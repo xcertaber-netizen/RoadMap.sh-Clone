@@ -1,0 +1,165 @@
+:root {
+    --bg-dark: #0f172a;
+    --card-bg: #1e293b;
+    --border-color: #334155;
+    --text-main: #94a3b8;
+    --text-bright: #f1f5f9;
+    --accent-blue: #3b82f6;
+    --accent-yellow: #facc15;
+    --hero-purple: #c084fc;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, sans-serif;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Yellow Header */
+.announcement-bar {
+    background-color: var(--accent-yellow);
+    color: #000;
+    text-align: center;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.start-btn {
+    background: #000;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 8%;
+    align-items: center;
+}
+
+.logo {
+    background: #fff;
+    color: #000;
+    font-weight: 900;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 22px;
+    display: inline-block;
+}
+
+.logo span { color: var(--accent-blue); }
+
+.nav-left { display: flex; align-items: center; gap: 40px; }
+
+.menu-items a {
+    color: var(--text-bright);
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 500;
+}
+
+.upgrade { color: var(--accent-yellow) !important; }
+
+.signup {
+    background: var(--accent-blue);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login { color: var(--text-bright); text-decoration: none; margin-right: 20px; }
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 10%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 56px;
+    color: var(--hero-purple);
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #d8b4fe, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p { font-size: 18px; color: var(--text-main); }
+
+/* Grid Layouts */
+.content { max-width: 1200px; margin: 0 auto; padding: 0 40px 100px; }
+
+.divider {
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    line-height: 0.1em;
+    margin: 60px 0 30px;
+}
+
+.divider span {
+    background: var(--bg-dark);
+    padding: 8px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+/* Cards */
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 18px 20px;
+    border-radius: 6px;
+    color: var(--text-bright);
+    font-weight: 500;
+    position: relative;
+    cursor: pointer;
+}
+
+.card:hover { border-color: #4f46e5; }
+
+.mark {
+    position: absolute;
+    right: 15px;
+    color: #475569;
+    font-size: 12px;
+}
+
+.custom-card {
+    border: 1px dashed var(--border-color);
+    background: transparent;
+    color: var(--text-main);
+    text-align: center;
+}
+
+.plain { text-align: center; padding: 25px; }
+
+.badge {
+    background: #a855f7;
+    font-size: 9px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    margin-left: 5px;
+}
+
+ 
